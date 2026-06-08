@@ -1,0 +1,6 @@
+[submodule "libs/STM32CubeF1"]
+	path = libs/STM32CubeF1
+	url = https://github.com/STMicroelectronics/STM32CubeF1.git
+[submodule "libs/STM32CubeF4"]
+	path = libs/STM32CubeF4
+	url = https://github.com/STMicroelectronics/STM32CubeF4.git
